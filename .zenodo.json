@@ -1,0 +1,38 @@
+{
+  "title": "Bitcoin after sky events, 2010–2026",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "language": "eng",
+  "version": "2026.05.15",
+  "publication_date": "2026-11-30",
+  "creators": [
+    {
+      "name": "BTC Tides"
+    }
+  ],
+  "description": "<p>Through May 15, 2026, bitcoin rose in the week after 102 of 196 full moons (52%). Any week: 55%. Normal for 196 weeks: 97–120 up. Every new moon, full moon, eclipse and planetary retrograde from 2009 to 2030, and bitcoin's change in the week after each from July 2010 to May 15, 2026, compared with any week of the same length. No prices are included: every change names the two Coin Metrics daily closes it compares, and recompute.mjs checks every row. Not a forecast or advice.</p><p>Licenses by file: sky events CC BY 4.0 (eclipse times: Eclipse Predictions by Fred Espenak and Jean Meeus (NASA's GSFC)); week-after changes, summary and claims CC BY-NC 4.0, derived from Coin Metrics Community Data. See LICENSE.md.</p>",
+  "keywords": [
+    "bitcoin",
+    "moon phases",
+    "full moon",
+    "lunar effect",
+    "eclipses",
+    "mercury retrograde",
+    "calendar anomalies",
+    "cryptocurrency"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isIdenticalTo",
+      "identifier": "https://btctides.com/data",
+      "resource_type": "dataset"
+    },
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://github.com/coinmetrics/data",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Cite as: BTC Tides (2026). Bitcoin after sky events, 2010–2026 (Version 2026.05.15) [Data set]. https://btctides.com/data"
+}

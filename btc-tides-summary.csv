@@ -1,0 +1,13 @@
+group,window_days,events,up,up_share_pct,any_window_up_pct,normal_low,normal_high,verdict
+full,7,196,102,52.0408,55.4382,97,120,within_normal
+new,7,195,103,52.8205,55.4382,97,119,within_normal
+super,7,63,33,52.3810,55.4382,28,41,within_normal
+blue,7,6,2,33.3333,55.4382,1,5,too_few
+lunar,7,35,18,51.4286,55.4382,15,24,within_normal
+solar,7,35,19,54.2857,55.4382,15,24,within_normal
+blood,7,16,6,37.5000,55.4382,6,12,within_normal
+mer_rx,23,50,25,50.0000,56.5648,22,34,within_normal
+ven_rx,43,10,4,40.0000,58.8010,3,8,within_normal
+mar_rx,75,7,3,42.8571,60.3750,2,6,too_few
+jup_rx,121,15,10,66.6667,64.0813,7,13,within_normal
+sat_rx,141,15,11,73.3333,64.7518,7,13,within_normal
